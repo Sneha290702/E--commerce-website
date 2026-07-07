@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Premium Collections | Irony Fashion</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,700|Montserrat:300,400,600" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Chivo:300,700|Playfair+Display:700i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS files -->
+    <link rel="stylesheet" href="css/style_index.css">
+    <link rel="stylesheet" href="css/categories.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+  </head>
+  <body>
+    <!-- navbar -->
+      <nav> 
+        <div class="logo">
+          <h3><a href="irony.html" class="logo-name">Irony</a></h3>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="contact.html">ContactUs</a></li>
+          <li><a href="login.html" id="login">Login</a></li>
+        </ul>
+        <div class="burger">
+          <div class="line1"></div>
+          <div class="line2"></div>
+          <div class="line3"></div>
+        </div>
+      </nav>
+    <!-- navbar -->
+
+    <!-- Premium Hero Section -->
+    <header class="hero-section">
+      <div class="hero-background-image" style="background-image: url('images/products-img/marcus-loke-xXJ6utyoSw0-unsplash (1).jpg');"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-subtitle">Elevate Your Everyday Style</span>
+        <h1 class="hero-title">Everyone Has A Style Statement</h1>
+        <p class="hero-tagline"><span class="colored-word">FIND YOURS HERE!</span></p>
+        <div class="hero-badges">
+          <span class="hero-badge">✨ 100% Original</span>
+          <span class="hero-badge">🚚 Free Shipping Over ₹999</span>
+          <span class="hero-badge">🔄 30-Day Returns</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Catalog Wrapper -->
+    <main class="catalog-container">
+      <!-- Toolbar: Filters and Search -->
+      <div class="catalog-toolbar">
+        <div class="filter-tabs">
+          <button class="filter-btn active" onclick="filterGender('all', this)">All Collections</button>
+          <button class="filter-btn" onclick="filterGender('women', this)">For Her</button>
+          <button class="filter-btn" onclick="filterGender('men', this)">For Him</button>
+        </div>
+        <div class="search-box">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="catalog-search" placeholder="Search brands, styles..." onkeyup="searchProducts()">
+        </div>
+      </div>
+
+      <!-- Instructions banner -->
+      <div class="instructions-banner">
+        <p>🛍️ <strong>Quick Action:</strong> Click on any product or the <strong>Add button</strong> to update your custom shopping list. Review your selections in the cart drawer.</p>
+      </div>
+
+      <!-- Women's Section -->
+      <section class="catalog-gender-group" id="women-section" data-gender="women">
+        <div class="section-header">
+          <h2 class="section-title">For <span class="colored-word">Her</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- Kurtis Subcategory -->
+        <div class="subcategory-wrapper" data-subcategory="kurti">
+          <h3 class="subcategory-heading">Kurtas & Ethnic Sets</h3>
+          <div class="product-grid kurti">
+            <!-- Kurti 1 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/kurti1.png" id="AKS  Kurta with Plazzzo & Dupatta || Rs.1799" alt="AKS Kurta with Palazzo & Dupatta" onclick="add(this.id)">
+                <span class="card-badge premium">Bestseller</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">AKS</span>
+                <h4 class="product-name">Kurta with Palazzo & Dupatta</h4>
+                <div class="product-rating">★★★★☆ <span>(4.2)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,799</span>
+                  <button class="card-add-btn" onclick="add('AKS  Kurta with Plazzzo & Dupatta || Rs.1799')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Kurti 2 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/kurti2.png" id="Nayo Women Solid Kurta with Trouser || Rs.1649" alt="Nayo Women Solid Kurta with Trouser" onclick="add(this.id)">
+                <span class="card-badge new">New</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Nayo</span>
+                <h4 class="product-name">Solid Kurta with Trouser</h4>
+                <div class="product-rating">★★★★★ <span>(4.8)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,649</span>
+                  <button class="card-add-btn" onclick="add('Nayo Women Solid Kurta with Trouser || Rs.1649')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kurti 3 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/kurti3.png" id="AKS Printed Staight Kurta || Rs.659" alt="AKS Printed Straight Kurta" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">AKS</span>
+                <h4 class="product-name">Printed Straight Kurta</h4>
+                <div class="product-rating">★★★★☆ <span>(4.0)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹659</span>
+                  <button class="card-add-btn" onclick="add('AKS Printed Staight Kurta || Rs.659')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kurti 4 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/kurti4.png" id="Fabindia Slim Fit Straight Kurta || Rs.1990" alt="Fabindia Slim Fit Straight Kurta" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Fabindia</span>
+                <h4 class="product-name">Slim Fit Straight Kurta</h4>
+                <div class="product-rating">★★★★★ <span>(4.7)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,990</span>
+                  <button class="card-add-btn" onclick="add('Fabindia Slim Fit Straight Kurta || Rs.1990')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Western Subcategory -->
+        <div class="subcategory-wrapper" data-subcategory="western">
+          <h3 class="subcategory-heading">Western Tops & Shirts</h3>
+          <div class="product-grid western">
+            <!-- Western 1 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/western1.png" id="Ives Solid Shirt Style Top || Rs.549" alt="Ives Solid Shirt Style Top" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Ives</span>
+                <h4 class="product-name">Solid Shirt Style Top</h4>
+                <div class="product-rating">★★★★☆ <span>(4.1)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹549</span>
+                  <button class="card-add-btn" onclick="add('Ives Solid Shirt Style Top || Rs.549')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Western 2 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/western2.png" id="Style Quotient Solid Top || Rs.554" alt="Style Quotient Solid Top" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Style Quotient</span>
+                <h4 class="product-name">Solid Top</h4>
+                <div class="product-rating">★★★★☆ <span>(4.3)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹554</span>
+                  <button class="card-add-btn" onclick="add('Style Quotient Solid Top || Rs.554')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Western 3 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/western3.png" id="HERE&NOW Printed A-Line Top || Rs.549" alt="HERE&NOW Printed A-Line Top" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">HERE & NOW</span>
+                <h4 class="product-name">Printed A-Line Top</h4>
+                <div class="product-rating">★★★★☆ <span>(4.2)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹549</span>
+                  <button class="card-add-btn" onclick="add('HERE&NOW Printed A-Line Top || Rs.549')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Western 4 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/western4.png" id="SASSAFRAS Ruffled Shirt Style Top || Rs. 549" alt="SASSAFRAS Ruffled Shirt Style Top" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">SASSAFRAS</span>
+                <h4 class="product-name">Ruffled Shirt Style Top</h4>
+                <div class="product-rating">★★★★★ <span>(4.6)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹549</span>
+                  <button class="card-add-btn" onclick="add('SASSAFRAS Ruffled Shirt Style Top || Rs. 549')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Athletic Shoes Subcategory -->
+        <div class="subcategory-wrapper" data-subcategory="g-shoes">
+          <h3 class="subcategory-heading">Women's Active Footwear</h3>
+          <div class="product-grid g-shoes">
+            <!-- G-Shoe 1 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/g-shoe1.png" id=" PUMA Women LQDCell || Rs.6999" alt="PUMA Women LQDCell" onclick="add(this.id)">
+                <span class="card-badge premium">Premium</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Puma</span>
+                <h4 class="product-name">Women LQDCell Active</h4>
+                <div class="product-rating">★★★★★ <span>(4.9)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹6,999</span>
+                  <button class="card-add-btn" onclick="add(' PUMA Women LQDCell || Rs.6999')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- G-Shoe 2 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/g-shoe2.png" id="ADIDAS Women Ultraboost19 Running || Rs.11899" alt="ADIDAS Women Ultraboost19 Running" onclick="add(this.id)">
+                <span class="card-badge premium">Elite</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Adidas</span>
+                <h4 class="product-name">Ultraboost19 Running</h4>
+                <div class="product-rating">★★★★★ <span>(4.9)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹11,899</span>
+                  <button class="card-add-btn" onclick="add('ADIDAS Women Ultraboost19 Running || Rs.11899')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- G-Shoe 3 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/g-shoe3.png" id="HRX Womwn Abslute Run  || Rs.1549" alt="HRX Women Absolute Run" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">HRX</span>
+                <h4 class="product-name">Women Absolute Run</h4>
+                <div class="product-rating">★★★★☆ <span>(4.1)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,549</span>
+                  <button class="card-add-btn" onclick="add('HRX Womwn Abslute Run  || Rs.1549')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- G-Shoe 4 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/g-shoe4.png" id="Skercher Women GO RUN  || Rs.3249" alt="Skechers Women GO RUN" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Skechers</span>
+                <h4 class="product-name">Women GO RUN Sport</h4>
+                <div class="product-rating">★★★★☆ <span>(4.4)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹3,249</span>
+                  <button class="card-add-btn" onclick="add('Skercher Women GO RUN  || Rs.3249')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Heels Subcategory -->
+        <div class="subcategory-wrapper" data-subcategory="heels">
+          <h3 class="subcategory-heading">Elegant Heels & Wedges</h3>
+          <div class="product-grid heels">
+            <!-- Heels 1 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/heels1.png" id="Shetopia Women Heels || Rs.499" alt="Shetopia Women Heels" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Shetopia</span>
+                <h4 class="product-name">Classy Strappy Heels</h4>
+                <div class="product-rating">★★★★☆ <span>(4.0)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹499</span>
+                  <button class="card-add-btn" onclick="add('Shetopia Women Heels || Rs.499')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Heels 2 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/heels2.png" id="ZAPATOZ Women Heeled Boots || Rs.527" alt="ZAPATOZ Women Heeled Boots" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Zapatoz</span>
+                <h4 class="product-name">Women Heeled Boots</h4>
+                <div class="product-rating">★★★★☆ <span>(4.2)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹527</span>
+                  <button class="card-add-btn" onclick="add('ZAPATOZ Women Heeled Boots || Rs.527')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Heels 3 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/heels3.png" id="Allen Solly Women Solid Wedged || Rs.2499" alt="Allen Solly Women Solid Wedges" onclick="add(this.id)">
+                <span class="card-badge premium">Quality</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Allen Solly</span>
+                <h4 class="product-name">Solid Premium Wedges</h4>
+                <div class="product-rating">★★★★★ <span>(4.7)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹2,499</span>
+                  <button class="card-add-btn" onclick="add('Allen Solly Women Solid Wedged || Rs.2499')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Heels 4 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/women/heels4.png" id="Shoetopia Women Heels || Rs.499" alt="Shoetopia Women Heels" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Shoetopia</span>
+                <h4 class="product-name">Elegant Formal Heels</h4>
+                <div class="product-rating">★★★★☆ <span>(4.3)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹499</span>
+                  <button class="card-add-btn" onclick="add('Shoetopia Women Heels || Rs.499')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Men's Section -->
+      <section class="catalog-gender-group" id="men-section" data-gender="men">
+        <div class="section-header">
+          <h2 class="section-title">For <span class="colored-word">Him</span></h2>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- Shirts Subcategory -->
+        <div class="subcategory-wrapper" data-subcategory="shirts">
+          <h3 class="subcategory-heading">Casual Shirts & Tees</h3>
+          <div class="product-grid shirts">
+            <!-- Shirt 1 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/shirt1.png" id="Difference of Opinion Printed Shirt || Rs.449" alt="Difference of Opinion Printed Shirt" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Difference of Opinion</span>
+                <h4 class="product-name">Printed Casual Shirt</h4>
+                <div class="product-rating">★★★★☆ <span>(4.0)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹449</span>
+                  <button class="card-add-btn" onclick="add('Difference of Opinion Printed Shirt || Rs.449')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shirt 2 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/shirt2.png" id="Moda Rapido Printed Round Neck T-shirt || Rs.486" alt="Moda Rapido Printed Round Neck T-shirt" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Moda Rapido</span>
+                <h4 class="product-name">Printed Round Neck Tee</h4>
+                <div class="product-rating">★★★★☆ <span>(4.1)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹486</span>
+                  <button class="card-add-btn" onclick="add('Moda Rapido Printed Round Neck T-shirt || Rs.486')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shirt 3 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/shirt3.png" id="DILLINGER Colourblocked Round Neck T-shirt || Rs.404" alt="DILLINGER Colourblocked Round Neck T-shirt" onclick="add(this.id)">
+                <span class="card-badge new">New</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">DILLINGER</span>
+                <h4 class="product-name">Colourblocked Crew Neck</h4>
+                <div class="product-rating">★★★★☆ <span>(4.4)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹404</span>
+                  <button class="card-add-btn" onclick="add('DILLINGER Colourblocked Round Neck T-shirt || Rs.404')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shirt 4 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/shirt4.png" id="Roadster T-shirt with Shoulder patch || Rs.519" alt="Roadster T-shirt with Shoulder patch" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Roadster</span>
+                <h4 class="product-name">Tee with Shoulder Patch</h4>
+                <div class="product-rating">★★★★☆ <span>(4.2)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹519</span>
+                  <button class="card-add-btn" onclick="add('Roadster T-shirt with Shoulder patch || Rs.519')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jeans Subcategory -->
+        <div class="subcategory-wrapper" data-subcategory="jeans">
+          <h3 class="subcategory-heading">Premium Men's Denim</h3>
+          <div class="product-grid jeans">
+            <!-- Jeans 1 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/jeans1.png" id="HIGHLANDER Men Slim Fit Jeans || Rs.874" alt="HIGHLANDER Men Slim Fit Jeans" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Highlander</span>
+                <h4 class="product-name">Men Slim Fit Jeans</h4>
+                <div class="product-rating">★★★★☆ <span>(4.3)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹874</span>
+                  <button class="card-add-btn" onclick="add('HIGHLANDER Men Slim Fit Jeans || Rs.874')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jeans 2 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/jeans2.png" id="Roadster Men Super Skinny Fit Jeans || Rs.1199" alt="Roadster Men Super Skinny Fit Jeans" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Roadster</span>
+                <h4 class="product-name">Super Skinny Fit Denim</h4>
+                <div class="product-rating">★★★★☆ <span>(4.2)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,199</span>
+                  <button class="card-add-btn" onclick="add('Roadster Men Super Skinny Fit Jeans || Rs.1199')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jeans 3 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/jeans3.png" id="Calvin Klein Jeans Mean Slim Straight Jeans || Rs.9599" alt="Calvin Klein Jeans Men Slim Straight Jeans" onclick="add(this.id)">
+                <span class="card-badge premium">Luxury</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Calvin Klein</span>
+                <h4 class="product-name">Men Slim Straight Jeans</h4>
+                <div class="product-rating">★★★★★ <span>(4.9)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹9,599</span>
+                  <button class="card-add-btn" onclick="add('Calvin Klein Jeans Mean Slim Straight Jeans || Rs.9599')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jeans 4 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/jeans4.png" id="LOCOMOTIVE Mean Slim Fit Jeans || Rs.999" alt="LOCOMOTIVE Men Slim Fit Jeans" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Locomotive</span>
+                <h4 class="product-name">Men Slim Fit Jeans</h4>
+                <div class="product-rating">★★★★☆ <span>(4.1)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹999</span>
+                  <button class="card-add-btn" onclick="add('LOCOMOTIVE Mean Slim Fit Jeans || Rs.999')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Joggers Subcategory (Bug Fixed!) -->
+        <div class="subcategory-wrapper" data-subcategory="joggers">
+          <h3 class="subcategory-heading">Comfort Sport Joggers</h3>
+          <div class="product-grid joggers">
+            <!-- Jogger 1 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/joggers1.png" id="HRX Men Solid Joggers || Rs.934" alt="HRX Men Solid Joggers" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">HRX</span>
+                <h4 class="product-name">Men Solid Joggers</h4>
+                <div class="product-rating">★★★★☆ <span>(4.4)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹934</span>
+                  <button class="card-add-btn" onclick="add('HRX Men Solid Joggers || Rs.934')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jogger 2 (BUG FIXED - was joggers1.png) -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/joggers2.png" id="PUMA Fit Training Joggers || Rs.1499" alt="Puma Fit Training Joggers" onclick="add(this.id)">
+                <span class="card-badge premium">Popular</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Puma</span>
+                <h4 class="product-name">Fit Training Joggers</h4>
+                <div class="product-rating">★★★★☆ <span>(4.5)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,499</span>
+                  <button class="card-add-btn" onclick="add('PUMA Fit Training Joggers || Rs.1499')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jogger 3 (BUG FIXED - was joggers1.png) -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/joggers3.png" id="Adidas Athletics Joggers || Rs.1899" alt="Adidas Athletics Joggers" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Adidas</span>
+                <h4 class="product-name">Athletics Comfort Joggers</h4>
+                <div class="product-rating">★★★★★ <span>(4.6)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,899</span>
+                  <button class="card-add-btn" onclick="add('Adidas Athletics Joggers || Rs.1899')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jogger 4 (BUG FIXED - was joggers1.png) -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/joggers4.png" id="Nike Therma Sport Joggers || Rs.2499" alt="Nike Therma Sport Joggers" onclick="add(this.id)">
+                <span class="card-badge new">Warm</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Nike</span>
+                <h4 class="product-name">Therma Sport Joggers</h4>
+                <div class="product-rating">★★★★★ <span>(4.8)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹2,499</span>
+                  <button class="card-add-btn" onclick="add('Nike Therma Sport Joggers || Rs.2499')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shoes Subcategory -->
+        <div class="subcategory-wrapper" data-subcategory="shoes">
+          <h3 class="subcategory-heading">Urban Men's Sneakers</h3>
+          <div class="product-grid shoes">
+            <!-- Shoe 1 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/shoe1.png" id="PUMA Men Clasp IDP Sneakers || Rs.1304" alt="PUMA Men Clasp IDP Sneakers" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Puma</span>
+                <h4 class="product-name">Men Clasp IDP Sneakers</h4>
+                <div class="product-rating">★★★★☆ <span>(4.2)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,304</span>
+                  <button class="card-add-btn" onclick="add('PUMA Men Clasp IDP Sneakers || Rs.1304')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shoe 2 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/shoe2.png" id="Levis Men Sneakers || Rs.1169" alt="Levis Men Sneakers" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Levi's</span>
+                <h4 class="product-name">Men Sneakers Comfort</h4>
+                <div class="product-rating">★★★★☆ <span>(4.3)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,169</span>
+                  <button class="card-add-btn" onclick="add('Levis Men Sneakers || Rs.1169')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shoe 3 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/shoe3.png" id="Mactree Men Sneakers || Rs.679" alt="Mactree Men Sneakers" onclick="add(this.id)">
+              </div>
+              <div class="product-info">
+                <span class="product-brand">Mactree</span>
+                <h4 class="product-name">Men Sneakers Casual</h4>
+                <div class="product-rating">★★★☆☆ <span>(3.8)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹679</span>
+                  <button class="card-add-btn" onclick="add('Mactree Men Sneakers || Rs.679')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Shoe 4 -->
+            <div class="product-card">
+              <div class="product-img-container">
+                <img src="images/products-img/men/shoe4.png" id="HRX Men Pro Sneakers || Rs.1699" alt="HRX Men Pro Sneakers" onclick="add(this.id)">
+                <span class="card-badge premium">Popular</span>
+              </div>
+              <div class="product-info">
+                <span class="product-brand">HRX</span>
+                <h4 class="product-name">Men Pro Sneakers Active</h4>
+                <div class="product-rating">★★★★★ <span>(4.7)</span></div>
+                <div class="product-price-row">
+                  <span class="price-val">₹1,699</span>
+                  <button class="card-add-btn" onclick="add('HRX Men Pro Sneakers || Rs.1699')" aria-label="Add to cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Finished catalog message -->
+      <div class="catalog-end-banner">
+        <div class="section-line last-hr-of-product"></div>
+      </div>
+    </main>
+
+    <!-- Floating Cart Badge Trigger -->
+    <button id="floating-cart-btn" class="floating-cart-btn" onclick="toggleCartDrawer(true)" aria-label="View Shopping Cart">
+      <div class="floating-cart-inner">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="floating-cart-icon"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+        <span id="floating-cart-count" class="floating-cart-count">0</span>
+      </div>
+    </button>
+
+    <!-- Slide-out Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+      <div class="cart-drawer-overlay" onclick="toggleCartDrawer(false)"></div>
+      <div class="cart-drawer-content">
+        <div class="cart-drawer-header">
+          <h2 class="head-of-cart">Your Cart</h2>
+          <button class="cart-drawer-close" onclick="toggleCartDrawer(false)" aria-label="Close Cart">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+        
+        <div class="cart-drawer-body">
+          <ul id="ul_pr" class="cart-items-list">
+            <!-- Dynamically injected items will go here -->
+          </ul>
+          
+          <div id="cart-empty-message" class="cart-empty-message">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="empty-bag-icon"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <p>Your shopping list is empty.</p>
+            <small>Can't see anything? Click and add your favorite fashion items from the catalog!</small>
+          </div>
+        </div>
+        
+        <div class="cart-drawer-footer">
+          <div class="price-summary">
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="cart-subtotal">₹0</span>
+            </div>
+            <div class="summary-row">
+              <span>Delivery</span>
+              <span id="cart-shipping">₹0</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total Amount</span>
+              <span id="cart-total">₹0</span>
+            </div>
+            <div class="shipping-notice" id="shipping-notice">
+              Free delivery for orders above ₹999!
+            </div>
+          </div>
+          
+          <div class="cart-actions">
+            <button class="btn-clear-list" onclick="emptyList()">
+              <span class="colored-word">Clear My List</span>
+            </button>
+            <button class="btn-checkout" id="btn-checkout" onclick="checkout()">
+              Checkout Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Order Success Modal Overlay -->
+    <div id="success-modal" class="success-modal-overlay">
+      <div class="success-modal-card">
+        <div class="success-modal-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        </div>
+        <h3 class="success-modal-title">Order Placed Successfully!</h3>
+        <p class="success-modal-text">Thank you for shopping with <strong>Irony</strong>. Your order is processed and will ship shortly.</p>
+        <button class="success-modal-btn" onclick="closeSuccessModal()">Continue Shopping</button>
+      </div>
+    </div>
+
+    <script src="js/nav.js"></script>
+    <script src="js/products.js"></script>
+  </body>
+</html>

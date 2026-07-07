@@ -1,0 +1,314 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Irony</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600|Playfair+Display:700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/nav.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Montserrat',sans-serif;
+            background:linear-gradient(135deg,#f5f5f5,#ececec);
+            color:#333;
+        }
+
+        /* NAVBAR */
+        nav{
+            width:100%;
+            position:fixed;
+            top:0;
+            left:0;
+            z-index:1000;
+        }
+
+        /* CONTACT SECTION */
+        .contact-section{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:120px 20px 50px;
+        }
+
+        .contact-container{
+            width:100%;
+            max-width:1100px;
+            background:#fff;
+            border-radius:20px;
+            overflow:hidden;
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            box-shadow:0 15px 40px rgba(0,0,0,0.12);
+        }
+
+        /* LEFT SIDE */
+        .contact-info{
+            background:linear-gradient(135deg,#b50e7d,#d63384);
+            color:#fff;
+            padding:60px 50px;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+        }
+
+        .contact-info h2{
+            font-family:'Playfair Display',serif;
+            font-size:42px;
+            margin-bottom:20px;
+        }
+
+        .contact-info p{
+            line-height:1.8;
+            margin-bottom:20px;
+            color:rgba(255,255,255,0.95);
+        }
+
+        .contact-card{
+            background:rgba(255,255,255,0.12);
+            backdrop-filter:blur(5px);
+            padding:15px;
+            border-radius:12px;
+            margin-bottom:15px;
+        }
+
+        .contact-card strong{
+            display:block;
+            margin-bottom:6px;
+            font-size:15px;
+        }
+
+        .contact-info a{
+            color:#ffd76b;
+            text-decoration:none;
+            font-weight:600;
+        }
+
+        .contact-info a:hover{
+            text-decoration:underline;
+        }
+
+        /* RIGHT SIDE */
+        .contact-form{
+            padding:60px 50px;
+        }
+
+        .contact-form h2{
+            font-size:34px;
+            margin-bottom:10px;
+            color:#333;
+        }
+
+        .contact-form p{
+            color:#666;
+            margin-bottom:30px;
+            line-height:1.7;
+        }
+
+        .input-group{
+            margin-bottom:20px;
+        }
+
+        .input-group input,
+        .input-group textarea{
+            width:100%;
+            padding:15px;
+            border:1px solid #ddd;
+            border-radius:10px;
+            font-size:15px;
+            transition:0.3s;
+            font-family:'Montserrat',sans-serif;
+        }
+
+        .input-group input:focus,
+        .input-group textarea:focus{
+            outline:none;
+            border-color:#b50e7d;
+            box-shadow:0 0 0 4px rgba(181,14,125,0.15);
+        }
+
+        .input-group textarea{
+            resize:vertical;
+            min-height:150px;
+        }
+
+        .btn{
+            width:100%;
+            padding:15px;
+            border:none;
+            border-radius:10px;
+            background:#b50e7d;
+            color:#fff;
+            font-size:16px;
+            font-weight:600;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#8f0b63;
+            transform:translateY(-2px);
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:900px){
+
+            .contact-container{
+                grid-template-columns:1fr;
+            }
+
+            .contact-info,
+            .contact-form{
+                padding:40px 30px;
+            }
+        }
+
+        @media(max-width:576px){
+
+            .contact-section{
+                padding:100px 15px 30px;
+            }
+
+            .contact-info h2{
+                font-size:32px;
+            }
+
+            .contact-form h2{
+                font-size:28px;
+            }
+
+            .contact-info,
+            .contact-form{
+                padding:30px 20px;
+            }
+
+            .input-group input,
+            .input-group textarea{
+                padding:13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <h3>
+                <a href="index.html" class="logo-name">Irony</a>
+            </h3>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+
+        <div class="contact-container">
+
+            <!-- Left Side -->
+            <div class="contact-info">
+
+                <h2>Contact Info</h2>
+
+                <p>
+                    Welcome to Irony. We are passionate about creating a smooth,
+                    enjoyable, and reliable shopping experience for every customer.
+                    Whether you have questions about products, orders, collaborations,
+                    or simply want to share feedback, we'd love to hear from you.
+                </p>
+
+                <div class="contact-card">
+                    <strong>Founder & Owner</strong>
+                    Sneha Banerjee
+                </div>
+
+                <div class="contact-card">
+                    <strong>Email</strong>
+                    irony2000@gmail.com
+                </div>
+
+                <div class="contact-card">
+                    <strong>LinkedIn</strong>
+                    <a href="https://www.linkedin.com/in/sneha-banerjee-b5a078279/" target="_blank">
+                        Connect with Me
+                    </a>
+                </div>
+
+                <div class="contact-card">
+                    <strong>Business Hours</strong>
+                    Monday – Saturday<br>
+                    10:00 AM – 7:00 PM
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="contact-form">
+
+                <h2>Send Us a Message</h2>
+
+                <p>
+                    Have a question, suggestion, or business inquiry?
+                    Fill out the form below and we'll get back to you as soon as possible.
+                </p>
+
+                <form action="#" method="POST">
+
+                    <div class="input-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+
+                    <div class="input-group">
+                        <textarea name="message" placeholder="Your Message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/nav.js"></script>
+
+</body>
+</html>
+```

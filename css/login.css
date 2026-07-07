@@ -1,0 +1,208 @@
+/* =====================
+   LOGIN SECTION
+===================== */
+
+.login {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 120px 8% 50px;
+}
+
+.login img {
+    width: 100%;
+    max-width: 420px;
+    display: block;
+    margin: auto;
+}
+
+.login-image {
+    width: 100%;
+    max-width: 450px;
+    object-fit: contain;
+}
+
+.vl {
+    width: 1px;
+    height: 350px;
+    background-color: #e85a48;
+    justify-self: center;
+}
+
+/* =====================
+   LOGIN TITLE
+===================== */
+
+center {
+    font-size: 32px;
+    font-weight: bold;
+    color: #e85a48;
+    font-family: 'Montserrat', sans-serif;
+    display: block;
+    margin-bottom: 20px;
+}
+
+/* =====================
+   LOGIN FORM
+===================== */
+
+.login-form {
+    max-width: 420px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.login-form input:focus {
+    border-color: #e85a48;
+    box-shadow: 0 0 8px rgba(232, 90, 72, 0.2);
+}
+
+/* =====================
+   BUTTONS
+===================== */
+
+.login-button {
+    width: 130px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background: #e85a48;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background: #d44b3a;
+    transform: translateY(-2px);
+}
+
+.back-button {
+    width: 130px;
+    height: 45px;
+    border-radius: 8px;
+    border: 2px solid #5d5c61;
+    background: transparent;
+    color: #5d5c61;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #5d5c61;
+    color: white;
+}
+
+/* =====================
+   DIVIDER
+===================== */
+
+hr {
+    border: none;
+    height: 2px;
+    width: 80px;
+    background: #caa529;
+    margin: 40px auto 20px;
+}
+
+/* =====================
+   SOCIAL LOGIN
+===================== */
+
+.other-login-op {
+    text-align: center;
+    color: #5d5c61;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+
+.other-login-op-img {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.other-login-op-img:hover {
+    transform: scale(1.15);
+}
+
+/* =====================
+   RESPONSIVE TABLET
+===================== */
+
+@media (max-width: 992px) {
+
+    .login {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .vl {
+        display: none;
+    }
+
+    .login img,
+    .login-image {
+        max-width: 320px;
+    }
+}
+
+/* =====================
+   RESPONSIVE MOBILE
+===================== */
+
+@media (max-width: 576px) {
+
+    .login {
+        padding: 100px 20px 30px;
+    }
+
+    center {
+        font-size: 24px;
+    }
+
+    .login-form {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .login-button,
+    .back-button {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .social {
+        gap: 15px;
+    }
+
+    .other-login-op-img {
+        width: 32px;
+        height: 32px;
+    }
+}
